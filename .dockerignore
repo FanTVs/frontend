@@ -1,5 +1,2 @@
 frontend/node_modules
-dist
-build
-.idea
-.git
+frontend/dist
